@@ -18,6 +18,7 @@ Some repositorys are forked from members who designed the script. If this is you
 ## 📝 — Latest post from [DEV Team](https://dev.to/devteam)
 
 <!-- BLOG-POST-LIST:START -->
+- [Congrats to the Presage SmartSpectra SDK Challenge Winners!](https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b)
 - [Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners](https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4)
 - [Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners](https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j)
 - [Welcome Thread - v405](https://dev.to/devteam/welcome-thread-v405-5dmj)
@@ -27,7 +28,6 @@ Some repositorys are forked from members who designed the script. If this is you
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5gfg)
 - [What was your win this week!?](https://dev.to/devteam/what-was-your-win-this-week-h3d)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-5559)
-- [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-cab)
 <!-- BLOG-POST-LIST:END -->
 
 
