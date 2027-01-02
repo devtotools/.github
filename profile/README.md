@@ -18,6 +18,8 @@ Some repositorys are forked from members who designed the script. If this is you
 ## 📝 — Latest post from [DEV Team](https://dev.to/devteam)
 
 <!-- BLOG-POST-LIST:START -->
+- [Congrats to December&#39;s MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in)
+- [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-27e)
 - [Our 10th Year, and a New Home: DEV&#39;s 2026 in Review 🎉](https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb)
 - [Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉](https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3)
 - [Welcome Thread - v408](https://dev.to/devteam/welcome-thread-v408-4bk1)
@@ -26,8 +28,6 @@ Some repositorys are forked from members who designed the script. If this is you
 - [Welcome Thread - v407](https://dev.to/devteam/welcome-thread-v407-473i)
 - [Top 7 Featured DEV Posts of the Week](https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57)
 - [What was your win this week?!](https://dev.to/devteam/what-was-your-win-this-week-4nn1)
-- [Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!](https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c)
-- [Welcome Thread - v406](https://dev.to/devteam/welcome-thread-v406-4a3b)
 <!-- BLOG-POST-LIST:END -->
 
 
